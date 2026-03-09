@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics Flow Club | Flow Club</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6', // Flow club often uses vibrant, focus-oriented colors
+                            600: '#0d9488',
+                            900: '#134e4a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom CSS */
+        body {
+            scroll-behavior: smooth;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen selection:bg-brand-500 selection:text-white">
+
+    <header class="fixed w-full top-0 z-50 glass-card">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2 cursor-pointer">
+                <div
+                    class="w-8 h-8 bg-brand-600 text-white flex items-center justify-center rounded-lg font-bold text-xl">
+                    F
+                </div>
+                <span class="font-bold text-xl tracking-tight">Flow Club</span>
+            </div>
+            <nav class="hidden md:flex gap-6 text-sm font-medium text-gray-600">
+                <a href="#" class="hover:text-brand-600 transition-colors">Clubs</a>
+                <a href="#" class="hover:text-brand-600 transition-colors">How it works</a>
+                <a href="#" class="hover:text-brand-600 transition-colors">Pricing</a>
+            </nav>
+            <div class="flex gap-4">
+                <button
+                    class="hidden md:block text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors">Log
+                    in</button>
+                <button
+                    class="bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold py-2 px-4 rounded-full transition-colors shadow-sm">
+                    Try for free
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-32 pb-16 px-4 sm:px-6">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 text-brand-600 text-sm font-semibold mb-6">
+                <span>🍎</span> Academics Club
+            </div>
+            <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 tracking-tight mb-6 leading-tight">
+                Make time for <span class="text-brand-600">research</span> and <span
+                    class="text-brand-600">writing.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                A dedicated space for scholars, researchers, and faculty members engaged in higher education to help
+                each other make steady progress through virtual co-working.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button
+                    class="bg-gray-900 hover:bg-gray-800 text-white text-lg font-semibold py-4 px-8 rounded-full transition-colors shadow-lg">
+                    Join the Academics Club
+                </button>
+                <button
+                    class="bg-white hover:bg-gray-50 text-gray-900 border border-gray-200 text-lg font-semibold py-4 px-8 rounded-full transition-colors shadow-sm">
+                    Explore other clubs
+                </button>
+            </div>
+            <p class="mt-4 text-sm text-gray-500">98% of members report academic or professional improvement.</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto mt-20 fade-in">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="text-3xl mb-4">🧠</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Body Doubling for Focus</h3>
+                    <p class="text-gray-600">Tap into the psychological power of working alongside others. Perfect for
+                        tackling daunting research papers or grading.</p>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="text-3xl mb-4">🌍</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Sessions in Every Timezone</h3>
+                    <p class="text-gray-600">Whether you are an early bird writer or a night owl coder, join 50+
+                        sessions running continuously around the globe.</p>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="text-3xl mb-4">🤝</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Academic Community</h3>
+                    <p class="text-gray-600">Connect with fellow PhDs, postdocs, and professors who understand the
+                        unique struggles of the academic workload.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-4xl mx-auto mt-24 fade-in">
+            <div class="flex justify-between items-end mb-8">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900">Upcoming Academic Sessions</h2>
+                    <p class="text-gray-600 mt-2">Join a hosted session to get into flow state.</p>
+                </div>
+                <a href="#" class="text-brand-600 font-semibold hover:underline hidden sm:block">View all schedule
+                    &rarr;</a>
+            </div>
+
+            <div id="sessions-container" class="space-y-4">
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-12 mt-12">
+        <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 text-center md:text-left flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <div class="font-bold text-xl tracking-tight text-gray-900 mb-2">Flow Club</div>
+                <p class="text-gray-500 text-sm">&copy; 2026 Flow Club. All rights reserved.</p>
+            </div>
+            <div class="flex gap-6 text-sm font-medium text-gray-500">
+                <a href="#" class="hover:text-gray-900">Terms</a>
+                <a href="#" class="hover:text-gray-900">Privacy</a>
+                <a href="#" class="hover:text-gray-900">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
